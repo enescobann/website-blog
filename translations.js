@@ -6,7 +6,7 @@ const translations = {
     titleAbout: "Hakkımda",
     titleProjects: "Projelerim",
     titleContact: "İletişim",
-    
+
     // index.html
     aboutTitle: "Ben Kimim?",
     aboutDesc: "Ben Enes. Süleyman Demirel Üniversitesi, Bilgisayar Mühendisliği 3. sınıf öğrencisiyim.",
@@ -14,7 +14,7 @@ const translations = {
     techDesc: "Ana odağım yapay zeka. Makine öğrenmesi ile modeller geliştirmek, derin öğrenme ile nöral ağlar eğitmek, LLM kurcalamak zevk aldığım şeylerden birkaç tanesi...",
     socialTitle: "Başka?",
     socialDesc: "Sadece teknik projeler ile yetinmiyorum. Öğrenci topluluklarında aktif roller alarak sorumluluk bilincimi ve sosyal becerilerimi geliştiriyorum.",
-    
+
     // projects.html
     projectsTitle: "Projelerim",
     project1Title: "Teknofest 2024 - Ulaşımda Yapay Zeka",
@@ -29,7 +29,9 @@ const translations = {
     project5Desc: "Anket verilerini analiz eden bir yapay zeka asistanı. Sayısal ve sayısal olmayan veriler manuel olarak analiz edilir ve LLM'e sunulur. LLM bu verileri yorumlar ve önceden belirtilmiş formata uygulanması için JSON formatında çıktılar verir. ",
     project6Title: "Çeşitli Oyun Projeleri",
     project6Desc: "Kendi ekibimiz ile geliştirdiğimiz oyunların mekanikleri, yapay zekaları, bu yapay zekalar için state machine'ler gibi elementlerin geliştirilmesi. ",
-    
+    project7Title: "Mloom",
+    project7Desc: "LLM ve makine öğrenmesi boru hatlarınızı (pipeline) takip etmek, izlemek ve koordine etmek için bir PyPI aracı. Maksimum gözlemlenebilirlik ile sadeliğe ve minimum uygulama eforuna odaklanır.\n\nProjenin temel amacı, bağımsız geliştiriciler ve araştırmacılar için endüstri standardı LLMOps araçlarına hafif bir alternatif geliştirmektir.",
+
     // contact.html
     contactTitle: "İletişim"
   },
@@ -40,7 +42,7 @@ const translations = {
     titleAbout: "About Me",
     titleProjects: "My Projects",
     titleContact: "Contact",
-    
+
     // index.html
     aboutTitle: "Who am I?",
     aboutDesc: "I'm Enes. I am a 3rd-year Computer Engineering student at Suleyman Demirel University.",
@@ -48,7 +50,7 @@ const translations = {
     techDesc: "My main focus is AI. Developing models with machine learning, training neural networks with deep learning, and tinkering with LLMs are a few of the things I enjoy...",
     socialTitle: "What else?",
     socialDesc: "I don't just settle for technical projects. I also develop my sense of responsibility and social skills by taking active roles in student communities.",
-    
+
     // projects.html
     projectsTitle: "My Projects",
     project1Title: "Teknofest 2024 - AI in Transportation",
@@ -63,7 +65,9 @@ const translations = {
     project5Desc: "An AI assistant that analyzes survey data. Numerical and non-numerical data is manually analyzed and presented to the LLM. The LLM interprets this data and outputs it in JSON format to be applied to a predefined format.",
     project6Title: "Various Game Projects",
     project6Desc: "Development of game mechanics, AI, and state machines for these AIs in games developed with our own team.",
-    
+    project7Title: "Mloom",
+    project7Desc: "A PyPI tool for tracking, monitoring and orchestrating your LLM and machine learning pipelines. Focuses on simplicity and minimum implementation effort with maximum observability.\n\nThe project's main goal is to develop a lightweight alternative to industry-standard LLMOps tools for independent developers and researchers.",
+
     // contact.html
     contactTitle: "Contact"
   }
